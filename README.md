@@ -16,7 +16,7 @@ https://github.com/user-attachments/assets/eeb61e84-d403-4820-9c51-c13aad5c5583
 
 [View all hardware photographs](Code/img/hardware/)
 
-## System Architecture
+## System High-Level Architecture
 
 <table>
   <tr>
