@@ -10,28 +10,11 @@ https://github.com/user-attachments/assets/eeb61e84-d403-4820-9c51-c13aad5c5583
 
 ## Hardware Details
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="Code/img/hardware/404096432_3202623633376143_4344644967332469688_n.jpg" width="100%">
-      <br>
-      <b>Bowling Lane</b>
-    </td>
-    <td align="center" width="33%">
-      <img src="Code/img/hardware/404937994_1094799904875952_3484753924668500660_n.jpg" width="100%">
-      <br>
-      <b>Ball Return</b>
-    </td>
-    <td align="center" width="33%">
-      <img src="Code/img/hardware/404315907_906815023937471_6322012633492418764_n.jpg" width="100%">
-      <br>
-      <b>Mechanical Assembly</b>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="Code/img/hardware-slideshow.gif" width="350" alt="Automatic bowling machine hardware slideshow">
+</p>
 
-[View all hardware photos](Code/img/hardware/)
-
+[View all hardware photographs](Code/img/hardware/)
 
 ## System Architecture
 
